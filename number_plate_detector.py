@@ -15,7 +15,7 @@ if not cap.isOpened():
     print("Error: Could not open video stream")
     exit()
 
-harcascade = 'haarcascade_russian_plate_number (1).xml'
+harcascade = 'haarcascade_russian_plate_number.xml'
 if not os.path.exists(harcascade):
     print(f"Error: Haar Cascade file '{harcascade}' not found")
     exit()
